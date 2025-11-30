@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "110155295864",
+    "project_id": "demantecomp1",
+    "storage_bucket": "demantecomp1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:110155295864:android:5ece8e15eae834d7bd118d",
+        "android_client_info": {
+          "package_name": "com.example.demantecomp1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA3SdDoaUxEuVoVHxotOWEsJ34e_xZ6_Go"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
