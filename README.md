@@ -12,16 +12,16 @@ Este proyecto es una plataforma web desarrollada en **Laravel** diseñada bajo e
 * **Frontend:** Blade Templates / CSS3
 * **Base de Datos:** PostgreSQL
 
-# App Móvil Accesible 📱
+# App Móvil Accesible 
 Una aplicación móvil multiplataforma desarrollada en **Flutter** que prioriza la inclusión mediante herramientas de asistencia integradas.
 
-### ♿ Herramientas de Inclusión:
+### Herramientas de Inclusión:
 * **Lector de pantalla nativo:** Optimizado para interactuar con TalkBack y VoiceOver.
 * **Modo de alto contraste:** Interfaz adaptable para mejorar la legibilidad.
 * **Escalado de texto:** Soporte completo para diferentes tamaños de fuente del sistema.
 * **Navegación asistida:** Diseño pensado para ser intuitivo y fácil de usar.
 
-### 🚀 Tecnologías:
+### Tecnologías:
 * **Framework:** Flutter
 * **Lenguaje:** Dart
 * **Estado:** Beta
