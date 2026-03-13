@@ -1,4 +1,4 @@
-# Portal Web con Foco en Accesibilidad 
+# Sensetech
 Este proyecto es una plataforma web desarrollada en **Laravel** diseñada bajo estándares de accesibilidad digital para garantizar que el contenido sea navegable para cualquier persona.
 
 ### Funcionalidades de Accesibilidad:
